@@ -9,7 +9,7 @@
     <meta property="og:site_name" content="Hyper Studios">
     <meta property="og:title" content="Hyper Studios — Content, Design &amp; Digital Builds">
     <meta property="og:description" content="From scroll-stopping edits and graphics to custom websites and mobile apps.">
-    <link rel="icon" type="image/svg+xml" href="/mark.svg">
+    <link rel="icon" type="image/png" sizes="96x96" href="/hyper-studios-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +19,6 @@
 <body id="top">
     <div class="cursor-glow" aria-hidden="true"></div>
     <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <symbol id="mark" viewBox="0 0 32 32"><path fill="currentColor" d="M16 1 31 16 16 31 1 16Zm0 8-7 7 7 7 7-7Z"/><path fill="currentColor" d="m16 12 4 4-4 4-4-4Z"/></symbol>
         <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
         <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
         <symbol id="play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></symbol>
@@ -34,11 +33,11 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="header">
         <div class="shell header-inner">
-            <a href="#top" class="brand" aria-label="Hyper Studios home"><svg><use href="#mark"/></svg><span>HYPER<span class="brand-accent">.STUDIOS</span></span></a>
+            <a href="#top" class="brand" aria-label="Hyper Studios home"><img class="brand-icon" src="/hyper-studios-icon.png" alt="" width="29" height="29"><span>HYPER<span class="brand-accent">.STUDIOS</span></span></a>
             <nav id="navigation" aria-label="Main navigation">
-                <a href="#services">Services</a><a href="#work">Showcase</a><a href="#contact">Contact</a>
+                <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#contact">Project Brief</a>
             </nav>
-            <a href="#contact" class="button header-cta">Start a project <svg class="icon"><use href="#arrow"/></svg></a>
+            <a href="https://wa.me/923273381420" class="button header-cta whatsapp-action">WhatsApp <svg class="icon" aria-hidden="true"><use href="#whatsapp-icon"/></svg></a>
             <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span></button>
         </div>
     </header>
@@ -48,12 +47,12 @@
             <div class="hero-atmosphere" aria-hidden="true"><span></span></div>
             <div class="shell hero-inner">
                 <div class="hero-content">
-                    <p class="hero-kicker"><span></span> CONTENT · GRAPHICS · WEB &amp; APP STUDIO</p>
+                    <p class="hero-kicker"><span></span> GLOBAL CREATIVE &amp; DIGITAL STUDIO</p>
                     <h1 id="hero-title">Next-gen visuals, edits<br><em>&amp; digital experiences.</em></h1>
                     <p class="hero-copy">Hyper Studios brings video editing, bold graphic design, and custom web and app design together to give your brand a distinct look.</p>
                     <div class="hero-actions">
-                        <a class="button primary" href="#contact">Launch your project <svg class="icon"><use href="#arrow"/></svg></a>
-                        <a class="button secondary" href="#services">Explore capabilities <svg class="icon"><use href="#down"/></svg></a>
+                        <a class="button whatsapp-action" href="https://wa.me/923273381420"><svg class="icon" aria-hidden="true"><use href="#whatsapp-icon"/></svg> Talk on WhatsApp</a>
+                        <a class="button secondary" href="#work">View portfolio <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
                     </div>
                 </div>
                 <div class="holo-stage">
@@ -129,21 +128,36 @@
         <section id="work" class="section work" aria-labelledby="work-title">
             <div class="shell">
                 <div class="section-top">
-                    <div><p class="eyebrow"><span>02</span> / STUDIO CONCEPTS</p><h2 id="work-title" tabindex="-1">Featured <em>studio work.</em></h2></div>
-                    <div class="work-intro"><p>Self-initiated concepts in motion, product design, and web.</p><a class="button secondary reel-trigger" href="/studio-reel.mp4"><svg class="icon" aria-hidden="true"><use href="#play"/></svg> Watch the studio reel</a></div>
+                    <div><p class="eyebrow"><span>02</span> / STUDIO CONCEPTS</p><h2 id="work-title" tabindex="-1">Studio <em>portfolio.</em></h2></div>
+                    <div class="work-intro"><p>Explore self-initiated concepts across all four disciplines.</p><a class="button secondary reel-trigger" href="/studio-reel.mp4"><svg class="icon" aria-hidden="true"><use href="#play"/></svg> Watch the studio reel</a></div>
                 </div>
-                <div class="work-grid">
-                    <article class="project" id="kinetic-form">
+                <div class="portfolio-filters" role="group" aria-label="Filter portfolio" hidden>
+                    <button type="button" data-filter="all" aria-pressed="true" aria-controls="portfolio-grid">All work</button>
+                    <button type="button" data-filter="video" aria-pressed="false" aria-controls="portfolio-grid">Video editing</button>
+                    <button type="button" data-filter="graphics" aria-pressed="false" aria-controls="portfolio-grid">Graphic design</button>
+                    <button type="button" data-filter="web" aria-pressed="false" aria-controls="portfolio-grid">Web design</button>
+                    <button type="button" data-filter="app" aria-pressed="false" aria-controls="portfolio-grid">App design</button>
+                </div>
+                <div class="work-grid" id="portfolio-grid">
+                    <article class="project" id="kinetic-form" data-category="graphics" data-description="A visual identity and campaign art study built around punchy typography, bold contrast, and a circular motif designed to carry across layouts.">
                         <div class="project-art kinetic" aria-hidden="true"><span class="art-meta">HYPER / VISUAL STUDIES<span>001</span></span><div class="kinetic-disc"></div><strong>KINETIC<span>FORM<span class="kinetic-dot">.</span></span></strong><span class="art-meta bottom">BUILT TO MOVE<span>↗</span></span></div>
                         <div class="project-info"><div><h3>Kinetic Form</h3><p>Campaign art direction &amp; graphic design</p></div><span class="tag">CONCEPT</span></div>
+                        <button type="button" class="project-preview" aria-haspopup="dialog" aria-label="Preview Kinetic Form" hidden>Preview project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
                     </article>
-                    <article class="project" id="orbit-project">
+                    <article class="project" id="orbit-project" data-category="app" data-description="A focus timer interface that strips a work session down to the essentials: a clear duration, one start control, and a calm visual rhythm.">
                         <div class="project-art orbit" aria-hidden="true"><span class="art-meta">HYPER / PRODUCT STUDIES<span>002</span></span><div class="orbit-copy"><strong>orbit<span>.</span></strong><small>Find your focus.</small></div><div class="phone"><div class="phone-badge"></div><small>FOCUS SESSION</small><div class="timer">25:00</div><b>Start focus</b></div><span class="art-meta bottom">DIGITAL PRODUCT<span>↗</span></span></div>
                         <div class="project-info"><div><h3>Orbit</h3><p>Focus timer app interface</p></div><span class="tag">CONCEPT</span></div>
+                        <button type="button" class="project-preview" aria-haspopup="dialog" aria-label="Preview Orbit" hidden>Preview project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
                     </article>
-                    <article class="project" id="veloce-storefront">
+                    <article class="project" id="veloce-storefront" data-category="web" data-description="A storefront concept that pairs large editorial typography with compact collection details to give a product launch a distinct visual identity.">
                         <div class="project-art veloce" aria-hidden="true"><span class="art-meta">HYPER / WEB STUDIES<span>003</span></span><div class="veloce-window"><span>VELOCÉ <small>01 / COLLECTION</small></span><strong>MADE<br>TO MOVE.</strong><svg viewBox="0 0 108 108"><path d="M54 1 107 54 54 107 1 54Zm0 23L24 54l30 30 30-30Z" fill="currentColor"/></svg></div><span class="art-meta bottom">DIGITAL STOREFRONT<span>↗</span></span></div>
                         <div class="project-info"><div><h3>Velocé Storefront</h3><p>Web design &amp; launch graphics</p></div><span class="tag">CONCEPT</span></div>
+                        <button type="button" class="project-preview" aria-haspopup="dialog" aria-label="Preview Velocé Storefront" hidden>Preview project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+                    </article>
+                    <article class="project" id="motion-reel" data-category="video" data-video="/studio-reel.mp4" data-description="An original, silent reel that brings Kinetic Form, Orbit, and Velocé Storefront together through cuts, transitions, and motion graphics.">
+                        <div class="project-art motion-reel" aria-hidden="true"><span class="art-meta">HYPER / MOTION STUDIES<span>004</span></span><svg class="icon"><use href="#play"/></svg><strong>STUDIO<br>IN MOTION.</strong><span class="art-meta bottom">SHOWREEL<span>↗</span></span></div>
+                        <div class="project-info"><div><h3>Studio in Motion</h3><p>Editing &amp; motion graphics showcase</p></div><span class="tag">REEL</span></div>
+                        <button type="button" class="project-preview" aria-haspopup="dialog" aria-label="Preview Studio in Motion" hidden>Preview project <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
                     </article>
                 </div>
             </div>
@@ -158,38 +172,76 @@
             <div class="shell contact-inner">
                 <div>
                     <p class="eyebrow"><span>04</span> / START A PROJECT</p><h2 id="contact-title" tabindex="-1">Let’s make<br><em>something.</em></h2>
-                    <p class="contact-copy">Tell us a little about what you have in mind. A rough idea is plenty to get started.</p>
+                    <p class="contact-copy">Choose your services and tell us what you have in mind. Preview your brief here, then open it in WhatsApp when you’re ready.</p>
                     <div class="contact-channels">
-                        <p class="channel-label">PAKISTAN INQUIRIES</p>
-                        <a class="whatsapp" href="https://wa.me/923273381420"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg><span><strong>Chat on WhatsApp</strong><small>+92 327 3381420</small></span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-                        <p class="international">Outside Pakistan? Use the project form to get in touch.</p>
+                        <p class="channel-label">PAKISTAN &amp; INTERNATIONAL INQUIRIES</p>
+                        <a class="whatsapp" id="studio-whatsapp" href="https://wa.me/923273381420"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg><span><strong>Chat on WhatsApp</strong><small>+92 327 3381420</small></span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
                     </div>
                 </div>
-                <form id="project-form" name="project-inquiry" action="/thank-you" method="post" data-netlify="true" netlify-honeypot="bot-field">
-                    <input type="hidden" name="form-name" value="project-inquiry">
-                    <p class="honeypot" hidden><label>Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-                    <div class="form-row">
-                        <label>Your name <input name="name" autocomplete="name" placeholder="Alex Morgan" required maxlength="100"></label>
-                        <label>Your email <input name="email" type="email" autocomplete="email" placeholder="alex@example.com" required maxlength="254"></label>
-                    </div>
-                    <label>What do you need?
-                        <select name="service" id="project-service" required>
-                            <option value="" disabled selected>Select a service</option><option>Video editing</option><option>Web design</option><option>App design</option><option>Graphic design</option><option>Multiple services / Not sure yet</option>
-                        </select>
-                    </label>
-                    <label>Tell us about your project <textarea name="message" rows="4" placeholder="What are you making, and when do you need it?" required maxlength="3000"></textarea></label>
-                    <button class="button primary" type="submit"><span>Send project brief</span> <svg class="icon"><use href="#arrow"/></svg></button>
-                    <p class="form-status" role="status"></p>
-                </form>
+                <div class="brief-stack" id="brief">
+                    <form class="brief-builder" id="whatsapp-brief" aria-label="WhatsApp project brief" hidden>
+                        <fieldset>
+                            <legend>Services <small>Choose as many as you need</small></legend>
+                            <div class="service-options">
+                                <label><input type="checkbox" name="service" value="Video editing" checked><span>Video editing</span></label>
+                                <label><input type="checkbox" name="service" value="Graphic design"><span>Graphic design</span></label>
+                                <label><input type="checkbox" name="service" value="Web design"><span>Web design</span></label>
+                                <label><input type="checkbox" name="service" value="App design"><span>App design</span></label>
+                                <label><input type="checkbox" name="service" value="Full launch bundle"><span>Full launch bundle</span></label>
+                            </div>
+                        </fieldset>
+                        <div class="form-row">
+                            <label>Your name / brand <input name="brand" autocomplete="name" placeholder="e.g. Ali Raza" maxlength="100"></label>
+                            <label>Estimated budget <select name="budget">
+                                <option>PKR 5,000–15,000 ($20–$60)</option><option selected>PKR 15,000–45,000 ($60–$180)</option><option>PKR 45,000–100,000 ($180–$400)</option><option>PKR 100,000+ ($400+)</option><option>Need a custom quote</option>
+                            </select></label>
+                        </div>
+                        <div class="form-row">
+                            <label>Timeline <select name="timeline"><option>Urgent (24–48 hours)</option><option selected>Within 1 week</option><option>2–4 weeks</option><option>Ongoing monthly</option></select></label>
+                            <label>Region <select name="region"><option>Pakistan (local)</option><option>International</option></select></label>
+                        </div>
+                        <label>Project details (optional) <textarea name="details" rows="3" maxlength="1000" placeholder="Tell us about your project…"></textarea></label>
+                        <div class="brief-preview"><p class="channel-label">LIVE WHATSAPP MESSAGE PREVIEW</p><p id="brief-message"></p></div>
+                        <a class="button whatsapp-action" id="send-whatsapp-brief" href="https://wa.me/923273381420" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#whatsapp-icon"/></svg> Open brief in WhatsApp</a>
+                        <p class="brief-note">You can review and send the message in WhatsApp.</p>
+                    </form>
+                    <details class="alternate-contact">
+                        <summary>Prefer not to use WhatsApp? Use the contact form.</summary>
+                        <form id="project-form" name="project-inquiry" action="/thank-you" method="post" data-netlify="true" netlify-honeypot="bot-field">
+                            <input type="hidden" name="form-name" value="project-inquiry">
+                            <p class="honeypot" hidden><label>Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+                            <div class="form-row">
+                                <label>Your name <input name="name" autocomplete="name" placeholder="Alex Morgan" required maxlength="100"></label>
+                                <label>Your email <input name="email" type="email" autocomplete="email" placeholder="alex@example.com" required maxlength="254"></label>
+                            </div>
+                            <label>What do you need?
+                                <select name="service" id="project-service" required>
+                                    <option value="" disabled selected>Select a service</option><option>Video editing</option><option>Web design</option><option>App design</option><option>Graphic design</option><option>Multiple services / Not sure yet</option>
+                                </select>
+                            </label>
+                            <label>Tell us about your project <textarea name="message" rows="4" placeholder="What are you making, and when do you need it?" required maxlength="3000"></textarea></label>
+                            <button class="button primary" type="submit"><span>Send project brief</span> <svg class="icon"><use href="#arrow"/></svg></button>
+                            <p class="form-status" role="status"></p>
+                        </form>
+                    </details>
+                </div>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <div class="shell footer-inner"><a href="#top" class="brand" aria-label="Hyper Studios home"><svg><use href="#mark"/></svg><span>HYPER<span class="brand-accent">.STUDIOS</span></span></a><p>Independent creative studio · Est. 2026</p><a class="text-link" href="#top">Back to top <svg class="icon"><use href="#arrow"/></svg></a></div>
+        <div class="shell footer-inner"><a href="#top" class="brand" aria-label="Hyper Studios home"><img src="/hyper-studios-logo.png" alt="" width="80" height="82"></a><p>Independent creative studio · Est. 2026</p><a class="text-link" href="#top">Back to top <svg class="icon"><use href="#arrow"/></svg></a></div>
     </footer>
-    <a class="floating-whatsapp" href="https://wa.me/923273381420" aria-label="Chat with Hyper Studios on WhatsApp for Pakistan inquiries" title="WhatsApp · Pakistan inquiries"><svg class="icon" aria-hidden="true"><use href="#whatsapp-icon"/></svg></a>
-    <dialog class="reel-dialog" aria-labelledby="reel-title" aria-describedby="reel-description">
+    <a class="floating-whatsapp" href="https://wa.me/923273381420" aria-label="Chat with Hyper Studios on WhatsApp" title="Chat on WhatsApp"><svg class="icon" aria-hidden="true"><use href="#whatsapp-icon"/></svg><span>WhatsApp</span></a>
+    <dialog class="reel-dialog project-dialog" aria-labelledby="project-preview-title" aria-describedby="project-preview-description">
+        <div class="reel-inner">
+            <div class="reel-header"><div><p class="eyebrow" id="project-preview-category"></p><h2 id="project-preview-title"></h2></div><form method="dialog"><button class="reel-close" autofocus aria-label="Close project preview"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form></div>
+            <div id="project-preview-media"></div>
+            <p id="project-preview-description"></p>
+            <a class="button whatsapp-action" id="project-preview-whatsapp" href="https://wa.me/923273381420" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#whatsapp-icon"/></svg> Ask about similar work</a>
+        </div>
+    </dialog>
+    <dialog class="reel-dialog studio-reel-dialog" aria-labelledby="reel-title" aria-describedby="reel-description">
         <div class="reel-inner">
             <div class="reel-header"><div><p class="eyebrow"><span>01–03</span> / MOTION STUDY</p><h2 id="reel-title">Hyper Studios reel</h2></div><form method="dialog"><button class="reel-close" autofocus aria-label="Close studio reel"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form></div>
             <video controls playsinline preload="none" aria-label="Silent studio reel: Kinetic Form, Orbit, and Velocé Storefront"></video>
